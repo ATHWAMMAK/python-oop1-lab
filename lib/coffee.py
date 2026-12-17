@@ -23,6 +23,6 @@ class Coffee:
  
     def tip(self):
         """Leave a tip: increases the price by 1."""
-        print("This coffee is great, here's a tip!")
+        print("This coffee is great, here’s a tip!")
         self.price += 1
  
